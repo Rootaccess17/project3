@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: sans-serif;
+    color: #666;
+    line-height: 1.8em;
+}
+.image1{
+    background-image: url(image1.png);
+    min-height: 100%;
+}
+.image1,.image2,.image3{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.image2{
+    background-image: url(image2.png);
+    min-height: 600px;
+}
+.image3{
+    background-image: url(image3.png);
+    min-height: 500px;
+}
+.textbg{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 70px;
+    letter-spacing: 5px;
+    color: black;
+}
+.ptext{
+    color: #f0f0f0;
+    padding: 20px;
+    font-weight: bold;
+}
+.para1{
+    padding: 50px 80px;
+    text-align: center;
+    background-color: #f4f4f4;
+    color: #666;
+}
+.para1 h1{
+    margin-bottom: 30px;
+    font-size: 50px;
+}
+.para{
+    padding: 50px 80px;
+    text-align: center;
+    color: white;
+    background-color: #313435;
+}
+.para p{
+    text-align: justify;
+}
+.para h1{
+    margin-bottom: 30px;
+    font-size: 50px;
+}
